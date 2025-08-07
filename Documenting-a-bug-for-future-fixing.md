@@ -7,4 +7,4 @@ The user is being saved to the DB, probably before the error is triggered.
 
 The error is likely happening after persistence—maybe during token generation or response writing.
 
-You're getting a 403 Forbidden, which implies some kind of security filter (or @PreAuthorize) is kicking in and rejecting the request.
+I'm getting a 403 Forbidden, which implies some kind of security filter (or @PreAuthorize) is kicking in and rejecting the request.
